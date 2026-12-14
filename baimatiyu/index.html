@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白马体育官网app_体育赛事直播平台_运动健身互动社区</title>
+<meta name="description" content="白马体育官网app是集体育赛事直播、运动数据分析与健身互动社区于一体的综合平台，覆盖足球篮球网球跑步等热门项目，为用户提供实时比分、专业教程与社群交流服务。">
+<meta name="keywords" content="白马体育官网app,体育赛事直播,运动健身社区">
+<meta name="author" content="白马体育官网app">
+<meta name="theme-color" content="#0f3d5c">
+<link rel="canonical" href="https://www.baimasports.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "白马体育官网app",
+  "url": "https://www.baimasports.example/",
+  "description": "白马体育官网app是集赛事直播、运动数据分析与健身互动社区于一体的综合体育平台。",
+  "foundingDate": "2019-05-18",
+  "areaServed": "CN",
+  "sameAs": [
+    "https://weibo.com/baimasports",
+    "https://www.douyin.com/baimasports"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#1c7aa8;
+  --accent:#e8622c;
+  --accent-soft:#fdeee6;
+  --ink:#1a2530;
+  --ink-2:#3f4f5e;
+  --muted:#6b7c8c;
+  --line:#dbe4ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,61,92,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92%);margin-inline:auto}
+
+/* Header */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.5px;white-space:nowrap;
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:8px;
+  color:var(--ink-2);font-size:.94rem;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:9px;padding:.42rem .7rem;font-size:.9rem;cursor:pointer;color:var(--brand);
+}
+.head-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;padding:.5rem 1rem;border-radius:10px;font-size:.92rem;font-weight:600;
+}
+.head-cta:hover{color:#fff;opacity:.9;text-decoration:none}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 85% 15%,rgba(28,122,168,.28),transparent 55%),
+    linear-gradient(150deg,#0f3d5c 0%,#12506f 55%,#1c7aa8 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.4rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.3);
+  padding:.22rem .8rem;border-radius:99px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{color:#fff}
+.hero h1 em{color:#ffd0b8;font-style:normal}
+.hero p{color:rgba(255,255,255,.88);max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d1531f;color:#fff;text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{min-width:90px}
+.hero-stats strong{display:block;font-size:1.55rem;color:#fff}
+.hero-stats span{font-size:.84rem;color:rgba(255,255,255,.75)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:18px;box-shadow:0 22px 50px rgba(0,0,0,.35)}
+.hero-visual .float-card{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;color:var(--ink);
+  border-radius:12px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.84rem;
+  display:flex;align-items:center;gap:.55rem;max-width:88%;
+}
+.hero-visual .float-card b{color:var(--brand)}
+.dot{width:9px;height:9px;border-radius:50%;background:#22b573;display:inline-block;flex:none}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,3.6rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:2px;margin-bottom:.4rem;display:block;
+}
+.sec-head p{color:var(--muted);margin-bottom:0}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 32px rgba(15,61,92,.14);border-color:#bcd3e3}
+.card h3{margin-top:.7rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6rem}
+.card .ico{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:1.1rem;
+}
+.tag{
+  display:inline-block;background:#eaf3f9;color:var(--brand-2);
+  font-size:.76rem;padding:.14rem .6rem;border-radius:99px;margin-right:.35rem;margin-bottom:.3rem;
+}
+
+/* Live match */
+.match-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.match{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+}
+.match .league{font-size:.78rem;color:var(--muted);letter-spacing:.5px;margin-bottom:.5rem;display:flex;justify-content:space-between;align-items:center}
+.live-badge{color:#fff;background:#e2411d;border-radius:6px;padding:.05rem .45rem;font-size:.72rem;font-weight:600}
+.teams{display:flex;justify-content:space-between;align-items:center;font-weight:600;margin-bottom:.7rem}
+.teams .score{color:var(--accent);font-size:1.15rem;font-weight:800}
+.match .meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted)}
+.mini-btn{
+  border:1px solid var(--brand-2);background:#fff;color:var(--brand-2);
+  border-radius:8px;padding:.24rem .7rem;font-size:.8rem;cursor:pointer;font-weight:600;
+}
+.mini-btn:hover{background:var(--brand-2);color:#fff}
+.mini-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* Filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.5rem;align-items:center}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:99px;padding:.34rem .95rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.filter-bar .chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.filter-bar .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-box input{
+  flex:1;min-width:200px;border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .9rem;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(28,122,168,.15)}
+.empty-tip{display:none;color:var(--muted);padding:1rem;background:#fff;border:1px dashed var(--line);border-radius:12px}
+
+/* Articles */
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(15,61,92,.14)}
+.article img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.article .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.article .body h3{font-size:1.06rem;margin-bottom:.5rem}
+.article .body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.article .foot{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);margin-top:.6rem}
+.article .acts{display:flex;gap:.5rem}
+.icon-btn{
+  border:none;background:transparent;color:var(--muted);cursor:pointer;
+  font-size:.82rem;padding:.2rem .4rem;border-radius:6px;display:inline-flex;align-items:center;gap:.25rem;
+}
+.icon-btn:hover{background:#f0f5f9;color:var(--brand-2)}
+.icon-btn.liked{color:var(--accent);font-weight:700}
+.icon-btn.saved{color:var(--brand-2);font-weight:700}
+
+/* Steps / timeline */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:800;color:#cfe0ec;display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1.02rem}
+
+/* FAQ */
+.faq{max-width:880px;margin-inline:auto}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* Reviews */
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.6rem;
+}
+.review .who{display:flex;align-items:center;gap:.7rem}
+.review .avatar{
+  width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  color:#fff;display:grid;place-items:center;font-weight:700;flex:none;
+}
+.review .who b{display:block;font-size:.94rem}
+.review .who span{font-size:.78rem;color:var(--muted)}
+.review p{font-size:.93rem;color:var(--ink-2);margin:0}
+.stars{color:#f0a500;font-size:.9rem;letter-spacing:1px}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#0f3d5c,#1c7aa8);
+  color:#fff;border-radius:18px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:rgba(255,255,255,.86);margin-bottom:0}
+.cta-band .btn-primary{justify-self:start}
+.cta-band .actions{display:flex;flex-direction:column;gap:.7rem;justify-self:end}
+
+/* Footer */
+footer.site-foot{background:#0b2c42;color:rgba(255,255,255,.72);padding:2.6rem 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+footer.site-foot h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site-foot a{color:rgba(255,255,255,.72)}
+footer.site-foot a:hover{color:#ffd0b8}
+footer.site-foot ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:rgba(255,255,255,.55)
+}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(15,61,92,.35);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16222c;color:#fff;padding:.62rem 1.2rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;max-width:90vw;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,26,38,.55);z-index:100;
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal .close{
+  position:absolute;top:.7rem;right:.8rem;border:none;background:#f0f5f9;
+  width:32px;height:32px;border-radius:50%;cursor:pointer;color:var(--ink-2);font-size:1rem;
+}
+.modal .close:hover{background:var(--accent-soft);color:var(--accent)}
+.modal .field{margin-bottom:.9rem}
+.modal .field label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:.3rem}
+.modal .field input,.modal .field textarea{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:.55rem .8rem;
+  font-size:.92rem;font-family:inherit;color:var(--ink);
+}
+.modal .field textarea{min-height:88px;resize:vertical}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3,.match-list,.article-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-band .actions{justify-self:start}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    order:5;flex-basis:100%;width:100%;margin-left:0;display:none;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0}
+  .head-cta{display:none}
+  .grid-3,.grid-2,.match-list,.article-grid,.steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-visual .float-card{position:static;margin-top:.8rem;max-width:100%}
+  .hero-visual img{border-radius:14px}
+  .article .body{padding:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <a class="logo" href="#top" aria-label="白马体育官网app 首页">
+      <span class="mark" aria-hidden="true">白</span>白马体育官网app
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#platform">平台概览</a></li>
+        <li><a href="#live">赛事直播</a></li>
+        <li><a href="#data">运动数据</a></li>
+        <li><a href="#guides">健身课堂</a></li>
+        <li><a href="#community">运动社区</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="head-cta" href="#download">获取客户端</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">赛事 · 数据 · 社区 一体化平台</span>
+        <h1 id="hero-title">白马体育官网app<br><em>让每一次运动都有迹可循</em></h1>
+        <p>白马体育官网app聚合足球、篮球、网球、跑步等主流项目的实时赛事直播与专业数据解析，同时提供训练计划、动作示范和运动社群互动，帮助运动爱好者在观看、学习与参与之间形成完整闭环。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">下载白马体育官网app</a>
+          <a class="btn btn-ghost" href="#live">查看今日赛程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1200+</strong><span>年度赛事场次</span></div>
+          <div><strong>46 万</strong><span>注册运动用户</span></div>
+          <div><strong>98.6%</strong><span>直播稳定率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="白马体育官网app用户在体育场进行跑步训练与赛事观赛">
+        <div class="float-card"><span class="dot" aria-hidden="true"></span>正在直播 · <b>城市篮球联赛</b> 第 3 节</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Platform -->
+  <section id="platform" aria-labelledby="platform-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">PLATFORM</span>
+        <h2 id="platform-title">白马体育官网app 平台概览</h2>
+        <p>从观赛到训练，从数据到社群，白马体育官网app 以运动者的真实需求组织产品结构，让体育内容不再只是被动观看，而是可以持续参与的日常。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">赛</div>
+          <h3>多项目赛事聚合</h3>
+          <p>覆盖足球、篮球、网球、羽毛球、马拉松等热门项目，赛事日历按周更新，赛前预告、赛况播报与赛后数据在同一页面呈现，减少多平台切换带来的信息割裂。</p>
+          <div><span class="tag">足球</span><span class="tag">篮球</span><span class="tag">跑步</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">数</div>
+          <h3>运动数据可视化</h3>
+          <p>跑量、配速、心率区间、投篮命中率等指标以图表方式沉淀，白马体育官网app 帮助用户看清训练趋势，为下一阶段的训练强度安排提供参考依据。</p>
+          <div><span class="tag">配速分析</span><span class="tag">心率区间</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">社</div>
+          <h3>真实运动社群</h3>
+          <p>按城市和项目划分的运动圈子，支持约练、打卡与经验分享。社区内容经过基础审核，鼓励发布训练记录与比赛心得，形成可持续的运动氛围。</p>
+          <div><span class="tag">约练</span><span class="tag">打卡</span><span class="tag">心得</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">课</div>
+          <h3>分阶训练课程</h3>
+          <p>从入门到进阶的训练计划按周排布，配合动作示范短视频与训练要点说明，适合希望系统提升体能与技术的运动爱好者循序渐进地练习。</p>
+          <div><span class="tag">入门</span><span class="tag">进阶</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">析</div>
+          <h3>赛事要点解析</h3>
+          <p>关键回合的战术拆解、球员表现点评与赛况复盘，用通俗语言解释专业内容，让关注赛事直播的用户在观赛之外获得更多理解比赛的视角。</p>
+          <div><span class="tag">战术</span><span class="tag">复盘</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">稳</div>
+          <h3>播放体验优化</h3>
+          <p>自适应码率与多线路切换机制，在网络波动时自动调整清晰度，尽量保证赛事直播画面连续，减少运动爱好者因卡顿错过关键瞬间的情况。</p>
+          <div><span class="tag">多线路</span><span class="tag">自适应</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live -->
+  <section id="live" class="alt-bg" aria-labelledby="live-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">LIVE</span>
+        <h2 id="live-title">今日赛事直播与赛程</h2>
+        <p>以下为白马体育官网app 赛事日历中的部分场次，点击“预约提醒”可在开赛前收到推送，点击“已预约”可取消提醒。</p>
+      </div>
+      <div class="match-list">
+        <article class="match">
+          <div class="league"><span>城市足球超级联赛</span><span class="live-badge">直播中</span></div>
+          <div class="teams"><span>东岸竞技</span><span class="score">2 : 1</span><span>西港联队</span></div>
+          <div class="meta"><span>下半场 67′</span><button class="mini-btn" data-remind="1">预约提醒</button></div>
+        </article>
+        <article class="match">
+          <div class="league"><span>职业篮球邀请赛</span><span class="live-badge">直播中</span></div>
+          <div class="teams"><span>北岭飞鹰</span><span class="score">78 : 74</span><span>南湾浪潮</span></div>
+          <div class="meta"><span>第 4 节 06:12</span><button class="mini-btn" data-remind="2">预约提醒</button></div>
+        </article>
+        <article class="match">
+          <div class="league"><span>城市网球公开赛</span><span class="live-badge" style="background:#1c7aa8">今晚</span></div>
+          <div class="teams"><span>林清越</span><span class="score">VS</span><span>周予安</span></div>
+          <div class="meta"><span>20:30 中心球场</span><button class="mini-btn" data-remind="3">预约提醒</button></div>
+        </article>
+        <article class="match">
+          <div class="league"><span>周末半程马拉松</span><span class="live-badge" style="background:#1c7aa8">明日</span></div>
+          <div class="teams"><span>滨江赛道</span><span class="score">21.1K</span><span>07:00 起跑</span></div>
+          <div class="meta"><span>报名人数 4820</span><button class="mini-btn" data-remind="4">预约提醒</button></div>
+        </article>
+        <article class="match">
+          <div class="league"><span>羽毛球团体赛</span><span class="live-badge" style="background:#1c7aa8">周六</span></div>
+          <div class="teams"><span>云顶俱乐部</span><span class="score">VS</span><span>青禾俱乐部</span></div>
+          <div class="meta"><span>14:00 体育馆二号场</span><button class="mini-btn" data-remind="5">预约提醒</button></div>
+        </article>
+        <article class="match">
+          <div class="league"><span>青少年游泳锦标赛</span><span class="live-badge" style="background:#1c7aa8">周日</span></div>
+          <div class="teams"><span>预赛 A 组</span><span class="score">09:00</span><span>预赛 B 组</span></div>
+          <div class="meta"><span>游泳馆标准池</span><button class="mini-btn" data-remind="6">预约提醒</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Data / articles with filter -->
+  <section id="data" aria-labelledby="data-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">INSIGHT</span>
+        <h2 id="data-title">运动数据与赛事解析</h2>
+        <p>按项目筛选白马体育官网app 的内容专题，搜索框支持实时过滤，输入项目名或主题关键词即可快速定位。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="足球">足球</button>
+        <button class="chip" data-filter="篮球">篮球</button>
+        <button class="chip" data-filter="跑步">跑步</button>
+        <button class="chip" data-filter="网球">网球</button>
+        <button class="chip" data-filter="训练">训练方法</button>
+      </div>
+      <div class="search-box">
+        <label for="searchInput" style="position:absolute;left:-9999px">搜索内容</label>
+        <input id="searchInput" type="search" placeholder="搜索专题，例如：配速、战术、体能……" autocomplete="off">
+      </div>
+      <div class="article-grid" id="articleGrid">
+        <article class="article" data-cat="足球 训练">
+          <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=700&q=70" alt="足球运动员在草地进行传球与跑位训练">
+          <div class="body">
+            <h3>边路进攻的三种跑位选择</h3>
+            <p>结合近期城市足球超级联赛的进攻回合，拆解边锋内切、套边和后插上三种跑位方式，帮助业余球员理解无球移动对进攻空间的影响。</p>
+            <div class="foot">
+              <span>足球 · 战术解析</span>
+              <span class="acts">
+                <button class="icon-btn like-btn" data-like="12" aria-pressed="false">♡ 128</button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-cat="篮球 训练">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=70" alt="篮球运动员在室内球馆进行投篮与运球练习">
+          <div class="body">
+            <h3>提升投篮稳定性的四周计划</h3>
+            <p>从手型固定、下肢发力到疲劳状态下的出手节奏，白马体育官网app 整理了一套可执行的四周围计划，适合每周训练三次的爱好者参考。</p>
+            <div class="foot">
+              <span>篮球 · 训练方法</span>
+              <span class="acts">
+                <button class="icon-btn like-btn" data-like="8" aria-pressed="false">♡ 96</button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-cat="跑步 训练">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=700&q=70" alt="跑者在城市步道进行配速训练">
+          <div class="body">
+            <h3>配速波动背后的体能信号</h3>
+            <p>当同一配速下的心率持续走高，往往意味着恢复不足或训练负荷偏大。文章结合跑者的周跑量记录，说明如何读取这些信号并调整训练节奏。</p>
+            <div class="foot">
+              <span>跑步 · 数据解读</span>
+              <span class="acts">
+                <button class="icon-btn like-btn" data-like="21" aria-pressed="false">♡ 214</button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-cat="网球 训练">
+          <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=700&q=70" alt="网球选手在硬地球场进行发球练习">
+          <div class="body">
+            <h3>发球抛球点的稳定训练</h3>
+            <p>抛球高度与位置的微小偏差会放大到击球效果上。文章提供三个可在训练前完成的抛球稳定性练习，并说明如何用手机慢动作回放自查。</p>
+            <div class="foot">
+              <span>网球 · 技术要点</span>
+              <span class="acts">
+                <button class="icon-btn like-btn" data-like="5" aria-pressed="false">♡ 74</button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-cat="足球 数据">
+          <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=700&q=70" alt="足球赛事现场观众与球场全景">
+          <div class="body">
+            <h3>一场比赛里的攻防转换效率</h3>
+            <p>攻防转换次数与转化率是观察球队节奏的重要切口。本文以近期两场城市联赛为样本，说明怎样围绕这些数据理解比赛走势。</p>
+            <div class="foot">
+              <span>足球 · 赛事复盘</span>
+              <span class="acts">
+                <button class="icon-btn like-btn" data-like="6" aria-pressed="false">♡ 61</button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-cat="篮球 数据">
+          <img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=700&q=70" alt="篮球比赛中的快攻与防守对抗">
+          <div class="body">
+            <h3>篮板球争夺中的卡位意识</h3>
+            <p>篮板不只取决于身高，卡位时机和身体角度同样关键。文章结合职业篮球邀请赛的回合样本，讲解业余球队可借鉴的卡位细节。</p>
+            <div class="foot">
+              <span>篮球 · 技术分析</span>
+              <span class="acts">
+                <button class="icon-btn like-btn" data-like="4" aria-pressed="false">♡ 48</button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的内容，试试其他关键词，例如“跑步”或“战术”。</p>
+    </div>
+  </section>
+
+  <!-- Guides / steps -->
+  <section id="guides" class="alt-bg" aria-labelledby="guides-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">START</span>
+        <h2 id="guides-title">四步开始使用白马体育官网app</h2>
+        <p>无论是想追一场比赛，还是想建立可持续的训练习惯，都可以从下面四个步骤开始。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>创建运动档案</h3>
+          <p>填写常练项目、训练目标与可用时间，白马体育官网app 会据此推荐赛事内容与训练计划，后续可随时调整。</p>
+        </div>
+        <div class="step">
+          <h3>订阅赛事日历</h3>
+          <p>关注喜欢的球队与项目，开赛前自动提醒，支持一键加入设备的系统日历，避免错过重要赛事直播。</p>
+        </div>
+        <div class="step">
+          <h3>选择训练计划</h3>
+          <p>按周查看训练安排，跟随动作示范完成练习，训练后在应用中记录时长与感受，保持连续的训练节奏。</p>
+        </div>
+        <div class="step">
+          <h3>加入本地社群</h3>
+          <p>在运动社区找到同城同项目的伙伴，参与约练与打卡，把一个人的坚持变成一群人的习惯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community / reviews -->
+  <section id="community" aria-labelledby="community-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">COMMUNITY</span>
+        <h2 id="community-title">来自运动社区的真实反馈</h2>
+        <p>白马体育官网app 的运动社区按城市与项目组织，下面是近期用户分享的使用感受与训练记录。</p>
+      </div>
+      <div class="grid-3">
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><b>陈屿 · 跑步</b><span>滨江跑团成员</span></div>
+          </div>
+          <div class="stars" aria-label="评分 5 分">★★★★★</div>
+          <p>用白马体育官网app 记录跑量快半年了，配速和心率的对比图很直观。周末的半马赛事提醒也很及时，现在基本每周都会约上跑团成员一起训练。</p>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">罗</span>
+            <div><b>罗一鸣 · 篮球</b><span>业余球队组织者</span></div>
+          </div>
+          <div class="stars" aria-label="评分 5 分">★★★★★</div>
+          <p>球队赛前会在社区里讨论战术，赛后再回看关键回合的解析，大家的沟通效率明显提高了。希望能继续增加本地业余联赛的场次覆盖。</p>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">许</span>
+            <div><b>许知夏 · 网球</b><span>周末球友</span></div>
+          </div>
+          <div class="stars" aria-label="评分 4 分">★★★★☆</div>
+          <p>发球训练的慢动作自查方法很实用，自己拍视频对照后动作稳了不少。赛事直播画质稳定，晚上看中心球场的比赛很流畅。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于白马体育官网app 的常见问题</h2>
+        <p>整理了用户咨询较多的几个问题，点击标题即可展开查看详细说明。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">白马体育官网app 支持哪些运动项目？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前覆盖足球、篮球、网球、羽毛球、游泳、跑步与马拉松等主流项目。赛事直播、数据解析和训练课程会按项目分类展示，后续将持续补充更多项目内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">赛事直播有回放吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>大部分已结束的赛事会在赛后提供回放入口，回放片段与赛事解析文章会在同一专题页展示，便于结合关键回合一起观看和理解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">训练计划适合零基础用户吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合。训练课程分为入门、进阶和强化三个层级，入门计划以基础动作和体能适应为主，并配有动作示范与注意事项说明，可以按自身节奏推进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何加入本地的运动社群？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在运动社区页面按城市和项目筛选，找到合适的圈子后提交加入申请，圈主确认后即可参与约练、打卡和话题讨论。建议先浏览圈子规则再发言。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">运动数据可以从其他设备同步吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持导入常见运动手表与手机健康应用的数据记录，导入后可在数据看板中统一查看跑量、配速和心率区间等指标，方便长期跟踪训练趋势。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="download" aria-labelledby="download-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="download-title">下载白马体育官网app，开始你的运动记录</h2>
+          <p>赛事提醒、训练计划、数据看板与本地社群，都在一个应用里完成。适配手机与平板，首次使用可选择感兴趣的项目快速上手。</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" id="copyLinkBtn">复制官网链接</button>
+          <button class="btn btn-ghost" id="reportBtn">内容反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>白马体育官网app</h3>
+        <p style="margin:0">面向运动爱好者的赛事直播与训练互动平台，聚合赛事、数据与社区内容，让运动成为可记录、可分享的日常。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#platform">平台概览</a></li>
+          <li><a href="#live">赛事直播</a></li>
+          <li><a href="#data">运动数据</a></li>
+          <li><a href="#guides">健身课堂</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门项目</h3>
+        <ul>
+          <li><a href="#live">足球赛事直播</a></li>
+          <li><a href="#live">篮球赛事直播</a></li>
+          <li><a href="#data">跑步数据解析</a></li>
+          <li><a href="#data">网球技术要点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">运动社区</a></li>
+          <li><a href="#download">客户端下载</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 白马体育官网app · 保留所有权利</span>
+      <span>赛事内容以实际播出为准 · 最后更新 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">内容反馈</h3>
+    <p>发现赛事信息或文章内容有误？请简要描述问题，我们会尽快核实处理。</p>
+    <div class="field">
+      <label for="fbType">反馈类型</label>
+      <input id="fbType" type="text" value="赛事信息有误" readonly>
+    </div>
+    <div class="field">
+      <label for="fbText">问题描述</label>
+      <textarea id="fbText" placeholder="请输入具体页面与问题描述……"></textarea>
+    </div>
+    <button class="btn btn-primary" id="fbSubmit">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var remindBtns = document.querySelectorAll('[data-remind]');
+  remindBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '已预约' : '预约提醒';
+      showToast(active ? '已加入赛前提醒，开赛前将通知你' : '已取消该场次的提醒');
+    });
+  });
+
+  var chips = document.querySelectorAll('.filter-bar .chip');
+  var cards = document.querySelectorAll('#articleGrid .article');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentFilter === 'all') || cat.indexOf(currentFilter) > -1;
+      var qOk = q === '' || text.indexOf(q) > -1 || cat.toLowerCase().indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+      showToast(liked ? '已点赞这篇内容' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    modalMask.classList.add('show');
+    document.getElementById('fbText').focus();
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) modalMask.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+  document.getElementById('fbSubmit').addEventListener('click', function(){
+    var text = document.getElementById('fbText').value.trim();
+    if(!text){
+      showToast('请先填写问题描述');
+      return;
+    }
+    modalMask.classList.remove('show');
+    document.getElementById('fbText').value = '';
+    showToast('反馈已提交，感谢你的帮助');
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
